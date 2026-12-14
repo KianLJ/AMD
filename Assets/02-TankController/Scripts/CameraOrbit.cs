@@ -1,28 +1,28 @@
 using System;
 using PlasticPipe.PlasticProtocol.Messages.Serialization;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class CameraOrbit : MonoBehaviour
 {
-    private TankController _followTarget;
-    
     private Vector3 _mCamAngles;
-    
     
     [SerializeField] private float mMinXAngleDeg = 10;
     [SerializeField] private float mMaxXAngleDeg = 60;
+    [SerializeField] private float mSensitivity = 1f;
     [SerializeField] private Transform mSpringArm;
     [SerializeField] private Transform mCamera;
+    
+    public Vector3 CamFwd { get => mCamera.forward; private set => mCamera.forward = value; }
 
     private void Awake()
     {
         LockCursor();
-        _followTarget = FindFirstObjectByType<TankController>();
     }
 
     public void OrbitTank(Vector2 context)
     {
-        Vector2 deltaPos = context;
+        Vector2 deltaPos = new Vector2(context.x * mSensitivity, context.y * mSensitivity);
 		
         //Flip Y Delta
         deltaPos.y *= -1;
@@ -31,6 +31,7 @@ public class CameraOrbit : MonoBehaviour
         _mCamAngles.y = Mathf.Repeat(_mCamAngles.y + deltaPos.x, 360f);
 		
         mSpringArm.rotation = Quaternion.Euler(_mCamAngles);
+        CamFwd = mCamera.forward;
     }
 
     private void LockCursor()
@@ -43,5 +44,11 @@ public class CameraOrbit : MonoBehaviour
     {
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+    }
+
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawLine(mCamera.position, CamFwd * 100f);
     }
 }

@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Serialization;
 
 public class TankController : MonoBehaviour
 {
@@ -12,7 +11,10 @@ public class TankController : MonoBehaviour
 	private float _mAccel;
 	public List<DriveWheel> mDriveWheels;
 
-	private CameraOrbit mCameraOrbit;
+	private CameraOrbit _mCameraOrbit;
+	
+	[SerializeField] private Track mRightTrack;
+	[SerializeField] private Track mLeftTrack;
 	
 	
 	private void Awake()
@@ -25,7 +27,7 @@ public class TankController : MonoBehaviour
 			mDriveWheels.Add(wheel);
 		}
 
-		mCameraOrbit = FindFirstObjectByType<CameraOrbit>();
+		_mCameraOrbit = FindFirstObjectByType<CameraOrbit>();
 	}
 
 	#region ActionMapping
@@ -60,45 +62,37 @@ public class TankController : MonoBehaviour
 	private void Handle_AcceleratePerformed(InputAction.CallbackContext context)
 	{
 		_mAccel = context.ReadValue<float>();
-		Debug.Log("Accelerate performed");
 	}
 
 	private void Handle_AccelerateCanceled(InputAction.CallbackContext context)
 	{
 		_mAccel = 0.0f;
-		Debug.Log("Accelerate canceled");
 	}
 
 	private void Handle_SteerPerformed(InputAction.CallbackContext context)
 	{
-		Debug.Log("Steer performed");
 	}
 
 	private void Handle_SteerCanceled(InputAction.CallbackContext context)
 	{
-		Debug.Log("Steer canceled");
 	}
 
 	private void Handle_FirePerformed(InputAction.CallbackContext context)
 	{
-		Debug.Log("Fire performed");
 	}
 
 	private void Handle_FireCanceled(InputAction.CallbackContext context)
 	{
-		Debug.Log("Fire canceled");
 	}
 
 	private void Handle_AimPerformed(InputAction.CallbackContext context)
 	{
-		mCameraOrbit.OrbitTank(context.ReadValue<Vector2>());
+		_mCameraOrbit.OrbitTank(context.ReadValue<Vector2>());
 		
-		Debug.Log("Aim performed");
 	}
 
 	private void Handle_ZoomPerformed(InputAction.CallbackContext context)
 	{
-		Debug.Log("Zoom performed");	
 	}
 
 	private void FixedUpdate()
