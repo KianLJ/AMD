@@ -46,9 +46,10 @@ public class CameraOrbit : MonoBehaviour
         Cursor.visible = true;
     }
 
-    private void OnDrawGizmos()
+    private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.cyan;
         Gizmos.DrawLine(mCamera.position, CamFwd * 100f);
     }
+        
 }

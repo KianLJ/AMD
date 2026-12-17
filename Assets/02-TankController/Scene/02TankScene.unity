@@ -1378,6 +1378,7 @@ GameObject:
   m_Component:
   - component: {fileID: 693492377}
   - component: {fileID: 693492378}
+  - component: {fileID: 693492379}
   m_Layer: 0
   m_Name: SuspensionArm3
   m_TagString: Untagged
@@ -1417,6 +1418,24 @@ MonoBehaviour:
   mSuspensionLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &693492379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 693492376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f05e87130fd8841a950bd8a8e23dd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 02-TankController-l016480p::RaycastSuspensionTest
+  mSpringLength: 1
+  mWheelRadius: 0.3
+  compressPercent: 0
+  mRigidbody: {fileID: 0}
+  mSuspensionDamping: 1
+  mSuspensionStiffness: 1
 --- !u!1 &795188233
 GameObject:
   m_ObjectHideFlags: 0
@@ -2905,6 +2924,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1087929409}
   - component: {fileID: 1087929410}
+  - component: {fileID: 1087929411}
   m_Layer: 0
   m_Name: SuspensionArm3
   m_TagString: Untagged
@@ -2944,6 +2964,24 @@ MonoBehaviour:
   mSuspensionLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1087929411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1087929408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f05e87130fd8841a950bd8a8e23dd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 02-TankController-l016480p::RaycastSuspensionTest
+  mSpringLength: 1
+  mWheelRadius: 0.3
+  compressPercent: 0
+  mRigidbody: {fileID: 0}
+  mSuspensionDamping: 1
+  mSuspensionStiffness: 1
 --- !u!1 &1124852847
 GameObject:
   m_ObjectHideFlags: 0
@@ -3290,6 +3328,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1208321946}
   - component: {fileID: 1208321947}
+  - component: {fileID: 1208321948}
   m_Layer: 0
   m_Name: SuspensionArm1
   m_TagString: Untagged
@@ -3329,6 +3368,24 @@ MonoBehaviour:
   mSuspensionLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1208321948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1208321945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f05e87130fd8841a950bd8a8e23dd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 02-TankController-l016480p::RaycastSuspensionTest
+  mSpringLength: 1
+  mWheelRadius: 0.3
+  compressPercent: 0
+  mRigidbody: {fileID: 0}
+  mSuspensionDamping: 1
+  mSuspensionStiffness: 1
 --- !u!1 &1235931972
 GameObject:
   m_ObjectHideFlags: 0
@@ -3840,6 +3897,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1689150373}
   - component: {fileID: 1689150374}
+  - component: {fileID: 1689150375}
   m_Layer: 0
   m_Name: SuspensionArm2
   m_TagString: Untagged
@@ -3879,6 +3937,24 @@ MonoBehaviour:
   mSuspensionLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1689150375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1689150372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f05e87130fd8841a950bd8a8e23dd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 02-TankController-l016480p::RaycastSuspensionTest
+  mSpringLength: 1
+  mWheelRadius: 0.3
+  compressPercent: 0
+  mRigidbody: {fileID: 0}
+  mSuspensionDamping: 1
+  mSuspensionStiffness: 1
 --- !u!1 &1692009104
 GameObject:
   m_ObjectHideFlags: 0
@@ -4033,6 +4109,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1749546096}
   - component: {fileID: 1749546097}
+  - component: {fileID: 1749546098}
   m_Layer: 0
   m_Name: SuspensionArm1
   m_TagString: Untagged
@@ -4072,6 +4149,24 @@ MonoBehaviour:
   mSuspensionLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1749546098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749546095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f05e87130fd8841a950bd8a8e23dd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 02-TankController-l016480p::RaycastSuspensionTest
+  mSpringLength: 1
+  mWheelRadius: 0.3
+  compressPercent: 0
+  mRigidbody: {fileID: 0}
+  mSuspensionDamping: 1
+  mSuspensionStiffness: 1
 --- !u!1 &1803464508
 GameObject:
   m_ObjectHideFlags: 0
@@ -4172,6 +4267,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1851593819}
   - component: {fileID: 1851593820}
+  - component: {fileID: 1851593821}
   m_Layer: 0
   m_Name: SuspensionArm2
   m_TagString: Untagged
@@ -4211,6 +4307,24 @@ MonoBehaviour:
   mSuspensionLayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &1851593821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1851593818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30f05e87130fd8841a950bd8a8e23dd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 02-TankController-l016480p::RaycastSuspensionTest
+  mSpringLength: 1
+  mWheelRadius: 0.3
+  compressPercent: 0
+  mRigidbody: {fileID: 0}
+  mSuspensionDamping: 1
+  mSuspensionStiffness: 1
 --- !u!1 &1896376904
 GameObject:
   m_ObjectHideFlags: 0
